@@ -1,0 +1,22 @@
+{
+  "source": "Existing canteen.txt project source",
+  "faqs": [
+    {"topic":"food_types","question":"What types of food are available?","answer":"The listed menu includes beverages, snacks, breakfast dishes, biriyani, noodles, fried rice, Mandhi, chicken and vegetarian curries, Indian breads, waffles, and ice cream."},
+    {"topic":"cheapest_item","question":"What is the cheapest item?","answer":"Tea is listed as the cheapest item at ₹10."},
+    {"topic":"mandhi","question":"What varieties of Mandhi are listed?","answer":"Normal Mandhi (Quarter) is ₹220, Alfaham Mandhi (Quarter) is ₹240, and Shawaya Mandhi (Quarter) is ₹260."},
+    {"topic":"vegetarian","question":"Are vegetarian items listed?","answer":"The source identifies Veg Biriyani (₹80), Veg Fried Rice (₹70), Paneer Makhani (₹180), Chilli Paneer (₹160), and Paneer Butter Masala (₹200) as vegetarian options. Dietary details for other items are not specified."},
+    {"topic":"desserts","question":"What desserts are listed?","answer":"Triple Chocolate Waffle (₹80), Nutella Pistachio Waffle (₹100), Vanilla Ice Cream (₹60), and Pistachio Ice Cream (₹80) are listed."},
+    {"topic":"bulk_orders","question":"How can I place a bulk order?","answer":"The source says to enquire about bulk food orders directly at the canteen counter."},
+    {"topic":"parcel","question":"Is parcel service available?","answer":"Parcel-service details are not specified. The source says to confirm details and any packing charges at the billing counter."},
+    {"topic":"feedback","question":"How can I share feedback?","answer":"The source welcomes feedback and suggestions about food quality, taste, service, and the overall canteen experience, but does not specify a contact channel."}
+  ],
+  "unknown_facts": {
+    "opening_hours":"Opening and closing times are not provided in the source.",
+    "location":"The canteen's exact location is not provided in the source.",
+    "payment_methods":"Specific payment methods are not confirmed; the source says management can specify them.",
+    "ingredients_and_allergens":"Verified ingredient and allergen information is not provided. Please check with canteen staff before ordering.",
+    "current_availability":"Live stock information is not provided. Menu listings do not confirm current availability.",
+    "todays_special":"No date-specific special is identified in the source.",
+    "dinner":"The source does not identify a dinner menu or dinner service."
+  }
+}
